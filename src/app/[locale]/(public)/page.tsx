@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 
+import { HomeAboutHow } from "@/components/public-site/home-about-how";
 import { HomeFaq } from "@/components/public-site/home-faq";
 import { HomeDiscoverySections } from "@/components/public-site/home-discovery-sections";
 import { HomeHero } from "@/components/public-site/home-hero";
@@ -38,6 +39,7 @@ export default async function HomePage({
       <HomeLearning locale={localeValue} dictionary={dictionary} />
       <HomeTrust locale={localeValue} dictionary={dictionary} />
       <HomeFaq locale={localeValue} dictionary={dictionary} />
+      <HomeAboutHow locale={localeValue} dictionary={dictionary} />
       <HomeDiscoverySections
         locale={localeValue}
         pricing={pricing}
